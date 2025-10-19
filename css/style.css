@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 600px;
+    background-color: aliceblue;
+}
+
+input {
+    margin: 1rem auto;
+    padding: 1rem;
+    height: 50px;
+    width: 90%;
+    display: block;
+    border: 1.5px solid seagreen;
+    background-color: aliceblue;
+}
+
+input:focus {
+    background-color: hsla(210, 100%, 60%, 0.2);
+    border-radius: none;
+    border: 1.5px solid seagreen;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-evenly;
+}
+#input-btn {
+    margin: 0;
+    width: 150px;
+    height: 50px;
+    background-color: seagreen;
+    border: none;
+    color: aliceblue;
+    font-weight: bolder;
+}
+#tab-btn {
+    margin: 0;
+    width: 150px;
+    height: 50px;
+    background-color: seagreen;
+    border: none;
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+#delete-btn {
+    margin: 0;
+    width: 150px;
+    height: 50px;
+    color: seagreen;
+    border: none;
+    background-color: aliceblue;
+    border: 1px solid seagreen;
+    font-weight: bolder;
+}
+
+
+
+ul {
+    margin: 1rem 5%;
+}
+
+li {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 5px;
+}
+
+a {
+    color: seagreen;
+    text-decoration: none;
+}
